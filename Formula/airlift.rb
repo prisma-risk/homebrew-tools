@@ -5,23 +5,23 @@ class Airlift < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/prisma-risk/homebrew-tools/releases/download/airlift-v0.6.1/airlift-v0.6.1-aarch64-apple-darwin.tar.gz"
-      sha256 "1596a804c4c4b18539abf877f9295107f3d8858e84dce72703f78bf0c33f4044"
+      url "https://github.com/prisma-risk/homebrew-tools/releases/download/airlift-v0.7.2/airlift-v0.7.2-aarch64-apple-darwin.tar.gz"
+      sha256 "a4fbee6d515f9350055e5c7f60680c97332ac98a97de1e8685b3d8f082115372"
     end
     on_intel do
-      url "https://github.com/prisma-risk/homebrew-tools/releases/download/airlift-v0.6.1/airlift-v0.6.1-x86_64-apple-darwin.tar.gz"
-      sha256 "32672995354e6f7a164967482715bec931da06a97e7393e99acecf90f2b55fc7"
+      url "https://github.com/prisma-risk/homebrew-tools/releases/download/airlift-v0.7.2/airlift-v0.7.2-x86_64-apple-darwin.tar.gz"
+      sha256 "4944ec40dbca67a4cc7641bf47fadfd375f165cfdf33fb0f4ec3ff237c1a6d2c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/prisma-risk/homebrew-tools/releases/download/airlift-v0.6.1/airlift-v0.6.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "81872dcc877defba1522cc3a387095c3aaeb2a350a805514f4f56c2589c91ca6"
+      url "https://github.com/prisma-risk/homebrew-tools/releases/download/airlift-v0.7.2/airlift-v0.7.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e62e66973c8a5ce83660d4986f44ec2a60caefe288bff5cb7744e5ac6c344335"
     end
     on_intel do
-      url "https://github.com/prisma-risk/homebrew-tools/releases/download/airlift-v0.6.1/airlift-v0.6.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8424400f8ffc5d41f67b952b5abc6877b025e859be0d305e5962b641d212390b"
+      url "https://github.com/prisma-risk/homebrew-tools/releases/download/airlift-v0.7.2/airlift-v0.7.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "30869be62bb218d396e75702dd05bd640fe907e3f12af20430402da45dfccedd"
     end
   end
 
