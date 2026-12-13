@@ -1,10 +1,10 @@
-# Prisma Risk Tools
+# PrismaRisk Tools
 
-Homebrew tap and release host for Prisma Risk customer tools.
+Homebrew tap and release host for PrismaRisk customer tools.
 
 ## airlift
 
-`airlift` uploads files to your Prisma Risk destinations. No AWS credentials
+`airlift` uploads files to your PrismaRisk destinations. No AWS credentials
 or SFTP required: authenticate with your organization's API key, and only
 changed files are transferred.
 
@@ -52,11 +52,11 @@ airlift destinations                         # list destinations you can push to
 airlift upload --dest <destination> <paths>  # upload files or folders
 ```
 
-Your Prisma Risk representative provides your organization's API key.
+Your PrismaRisk representative provides your organization's API key.
 
 ## Support
 
-Contact your Prisma Risk representative.
+Contact your PrismaRisk representative.
 
 Binaries distributed through this tap are proprietary software.
-Copyright (c) 2026 Prisma Risk. All rights reserved.
+Copyright (c) 2026 PrismaRisk Inc. All rights reserved.
